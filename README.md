@@ -5,7 +5,7 @@ Member of [HYU NLP Lab](https://sites.google.com/view/hyu-nlp/), advised by [Pro
 
 <p align="left">
   <a href="https://sites.google.com/view/minseo-eric-kim"><img alt="Main website" src="https://img.shields.io/badge/Website-Main-1f77b4?style=flat-square"></a>
-  <a href="https://sites.google.com/view/minseo-eric-kim/cv"><img alt="CV" src="https://img.shields.io/badge/CV-Document-0f5f9c?style=flat-square"></a>
+  <a href="https://drive.google.com/open?id=1IqsdAh_5WBhv52g4uN_0LfVrx_qsPWlR"><img alt="CV" src="https://img.shields.io/badge/CV-Document-0f5f9c?style=flat-square"></a>
   <a href="https://scholar.google.com/citations?user=bZFv4dYAAAAJ&hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-Profile-1f77b4?style=flat-square"></a>
   <a href="mailto:er1123090@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-er1123090%40gmail.com-494e52?style=flat-square"></a>
 </p>
@@ -36,7 +36,7 @@ My broader goal is to develop human-centered language technologies that support 
 
 - Main website: [Minseo (Eric) Kim](https://sites.google.com/view/minseo-eric-kim)
 - GitHub Pages: [er1123090.github.io](https://er1123090.github.io/)
-- CV: [Document](https://sites.google.com/view/minseo-eric-kim/cv)
+- CV: [Document](https://drive.google.com/open?id=1IqsdAh_5WBhv52g4uN_0LfVrx_qsPWlR)
 - Google Scholar: [Profile](https://scholar.google.com/citations?user=bZFv4dYAAAAJ&hl=en)
 - LinkedIn: [minseo-kim-878526276](https://www.linkedin.com/in/minseo-kim-878526276/)
 - X: [@er1123090](https://x.com/er1123090)
